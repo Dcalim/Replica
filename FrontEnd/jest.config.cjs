@@ -1,5 +1,9 @@
 module.exports = {
   testEnvironment: "node",
+  collectCoverageFrom: ["src/utils/**/*.ts", "src/reducers/ui.ts"],
+  coverageThreshold: {
+    global: { statements: 80, lines: 80, branches: 70 },
+  },
   transform: {
     "^.+\\.tsx?$": [
       "ts-jest",

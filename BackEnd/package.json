@@ -28,6 +28,16 @@
   "jest": {
     "testEnvironment": "node",
     "testTimeout": 20000,
-    "testRegex": "tests/.*\\.test\\.js$"
+    "testRegex": "tests/.*\\.test\\.js$",
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "statements": 80,
+        "lines": 80,
+        "branches": 70
+      }
+    }
   }
 }
